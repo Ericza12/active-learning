@@ -28,7 +28,23 @@ AI 助手常见的坏习惯：遇到不熟悉的场景就直接说做不到、�
 
 ## 流程
 
-遇到不会的 → 判断类型 → 先查已有资产 → GitHub 学习 → 最小验证 → 用户确认 → 使用 → 进记忆 / 沉淀为 skill → 下次直接用
+遇到不会的 → 判断类型 → 先查已有资产 → GitHub 学习 → 最小验证（执行门控） → 用户确认 → 使用 → 会话末清扫 → 过门入库（计数、置信度、分流晋升） → 定期复评 → 下次直接用
+
+## 版本
+
+- **v2（2026-12-06）**：新增入库三条件门、模式键去重计数、置信度评分与衰减、失败教训一句话压缩与条数上限、按变化速度再验证、晋升按类型分流＋项目级/全局级作用域、会话末清扫、已沉淀技能定期复评。
+- **v1（2026-12-06）**：判断机制、关联搜索、先验证再使用、用户确认、沉淀记忆与升级条件。
+
+## 参考与致谢
+
+v2 的新增机制借鉴自以下公开项目（均为机制层面的借鉴与原创表述，未复制原文）：
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC)（continuous-learning-v2，MIT）：置信度评分与衰减、项目级/全局级作用域晋升。
+- [pskoett/self-improving-agent](https://github.com/pskoett/self-improving-agent)（无 License，仅借鉴机制）：模式键去重计数、按变化速度再验证、会话末清扫、晋升按类型分流。
+- [Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills)（MIT）：入库三条件门（黄金路径）。
+- [noahshinn/reflexion](https://github.com/noahshinn/reflexion)（MIT）：失败先压缩成一句教训再入库、记忆缓冲有界。
+- [MineDojo/Voyager](https://github.com/MineDojo/Voyager)（MIT）：执行门控入库、技能以自然语言描述作检索键。
+- [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot)（MIT）：技能库的复评与进化（Evaluate/Evolve）环节。
 
 ## 文件说明
 
